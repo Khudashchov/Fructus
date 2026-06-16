@@ -1,0 +1,13 @@
+{
+  "name": "fructus",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter fructus-frontend dev",
+    "build": "pnpm --filter fructus-frontend build",
+    "preview": "pnpm --filter fructus-frontend preview"
+  },
+  "workspaces": [
+    "fructus-frontend"
+  ]
+}
